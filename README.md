@@ -16,7 +16,6 @@ Built with Claude Code. It calls hosted models and runs when I start it.
 ## Beyond code
 
 - 🌊 I'm from Prayagraj, where rivers are more than just rivers. At Sangam, I can happily sit beside the water during sunset and do absolutely nothing.
-- 🚗 I love driving, one of favourite routes is 🏔️ Kinnaur highway from Narkanda to Kalpa.
 - 🎶 I trained in Indian classical vocal music as a child. My voice changed in my teens, and that was the end of my singing career.
 - 📚 Osho.
 - 🚗 I love driving, especially the deadly Kinnaur highway from Narkanda to Kalpa.
