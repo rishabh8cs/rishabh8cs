@@ -1,4 +1,4 @@
-# Hi, I'm Rishabh Verma 👋
+# Hi, I'm Rishabh 👋
 
 **Senior Data Engineer** based in Gurugram, India. I build batch and real-time data pipelines with Spark, Kafka, Scala, SQL and Airflow, mostly for finance and logistics systems. I'm now moving toward AI engineering and AI data engineering.
 
@@ -16,5 +16,5 @@ Built with Claude Code. It calls hosted models and runs when I start it. Next: v
 ## Beyond code
 
 - 🎶 I trained in Indian classical vocal music as a child. My voice changed in my teens, and that was the end of my singing career.
-- 📚 I read Osho.
-- 🚗 I love driving, especially the Kinnaur highway from Narkanda to Kalpa.
+- 📚 Osho.
+- 🚗 I love driving, especially the deadly Kinnaur highway from Narkanda to Kalpa.
