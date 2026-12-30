@@ -1,4 +1,4 @@
-# Hi, I'm Rishabh Verma 👋
+# Hi, I'm Rishabh  👋
 
 **Senior Data Engineer** based in Gurugram, India. I build batch and real-time data pipelines with Spark, Kafka, Scala, SQL and Airflow, mostly for finance and logistics systems. I'm now moving toward AI engineering and AI data engineering.
 
@@ -14,7 +14,7 @@ A personal job-search pipeline in Python and SQLite. It collects data and AI eng
 Built with Claude Code. It calls hosted models and runs when I start it.
 
 ### [Dexter](https://github.com/rishabh8cs/dexter)
-Ask for a data rule in plain English. A LangGraph agent writes the SQL, checks that it is read-only, shows a sample and releases the file only after approval. Python, FastAPI, React, pgvector, DuckDB. A personal demo on made-up data: [try it](https://labs.rishabhv.com/dexter/).
+Ask for a data rule in plain English. A LangGraph agent writes the SQL, checks that it is read-only, shows a sample and releases the file only after approval. Python, FastAPI, React, pgvector, DuckDB. demo: [try it](https://labs.rishabhv.com/dexter/).
 
 ## Beyond code
 
