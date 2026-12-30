@@ -9,7 +9,7 @@
 ## Featured projects
 
 ### [treg-jobsearch](https://github.com/rishabh8cs/treg-jobsearch)
-A personal job-search pipeline in Python and SQLite. It collects data and AI engineering roles from company job boards and job APIs, filters and de-duplicates them, scores fit with hosted models on Cloudflare Workers AI, and emails a ranked digest. It has daily and monthly spend caps on the paid job-data API and a unit-test suite.
+A personal job-search pipeline in Python and SQLite. It collects roles matching to profile from company job boards and job APIs, filters and de-duplicates them, scores fit with hosted models on Cloudflare Workers AI, and emails a ranked digest. It has daily and monthly spend caps on the paid job-data API and a unit-test suite.
 
 Built with Claude Code. It calls hosted models and runs when I start it.
 
